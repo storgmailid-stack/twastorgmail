@@ -1,0 +1,9 @@
+{
+    "name": "StorGmail",
+    "short_name": "SGL",
+    "description": "Aplikasi resmi Storgmail untuk mitra kerjakan tugas, pantau saldo.",
+    "start_url": "https://storgmail.web.id/app/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
